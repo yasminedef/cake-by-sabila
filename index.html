@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFF9F0" />
+  <title>Sabila Cake Design | Gâteaux personnalisés</title>
+  <meta name="description" content="Découvrez les créations personnalisées de Sabila Cake Design : wedding cakes, gâteaux d'anniversaire, number cakes et douceurs imaginées selon vos envies." />
+  <meta property="og:title" content="Sabila Cake Design | Gâteaux personnalisés" />
+  <meta property="og:description" content="Des créations uniques, imaginées avec passion pour sublimer vos plus beaux moments." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/images/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo" aria-label="Sabila Cake Design - Accueil">
+        <!-- Remplacer par le logo original : assets/images/logo.png -->
+        <img src="assets/images/logo.png" alt="Logo Sabila Cake Design" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <span class="logo-text" style="display:none;">SABILA<span class="logo-sub">Cake Design</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#accueil" class="nav-link">Accueil</a></li>
+          <li><a href="#creations" class="nav-link">Nos créations</a></li>
+          <li><a href="#menu" class="nav-link">Notre menu</a></li>
+          <li><a href="#apropos" class="nav-link">À propos</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li class="nav-cta-mobile">
+            <a href="#" class="btn btn-whatsapp btn-full whatsapp-link">Commander sur WhatsApp</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="#" class="btn btn-whatsapp header-cta whatsapp-link">Commander sur WhatsApp</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero section" id="accueil">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="eyebrow">SABILA CAKE DESIGN</span>
+          <h1 class="hero-title">L'art de créer<br>des gâteaux uniques</h1>
+          <div class="gold-divider"></div>
+          <p class="hero-sub">Des créations personnalisées, imaginées avec passion pour sublimer vos plus beaux moments.</p>
+          <div class="hero-actions">
+            <a href="#creations" class="btn btn-primary">Découvrir nos créations</a>
+            <a href="#commander" class="btn btn-outline">Passer commande</a>
+          </div>
+          <p class="hero-note">Des créations uniques, pensées pour vous.</p>
+        </div>
+        <div class="hero-image reveal">
+          <div class="frame">
+            <!-- Remplacer : assets/images/hero-cake.jpg -->
+            <img src="assets/images/hero-cake.jpg" alt="Création signature Sabila Cake Design" loading="eager" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INTRO ===== -->
+    <section class="intro section">
+      <div class="container intro-inner reveal">
+        <div class="gold-divider"></div>
+        <h2 class="section-title">Bien plus qu'un gâteau,<br><em>une création unique</em></h2>
+        <p class="intro-text">Chaque création est imaginée avec soin pour donner vie à vos envies. Des anniversaires aux mariages, nous créons des gâteaux personnalisés qui reflètent votre univers et accompagnent vos plus beaux souvenirs.</p>
+        <p class="intro-highlight">Votre imagination, notre inspiration.</p>
+        <div class="gold-divider"></div>
+      </div>
+    </section>
+
+    <!-- ===== CREATIONS ===== -->
+    <section class="creations section" id="creations">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Portfolio</span>
+          <h2 class="section-title">Nos créations</h2>
+          <p class="section-sub">Découvrez quelques-unes de nos créations, imaginées avec passion et réalisées selon vos envies.</p>
+        </div>
+
+        <div class="filters reveal" id="filters" role="tablist" aria-label="Filtrer les créations">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tous</button>
+          <button class="filter-btn" data-filter="wedding" role="tab" aria-selected="false">Wedding Cakes</button>
+          <button class="filter-btn" data-filter="anniversaire" role="tab" aria-selected="false">Anniversaire</button>
+          <button class="filter-btn" data-filter="fiancailles" role="tab" aria-selected="false">Fiançailles</button>
+       
+        </div>
+
+        <div class="gallery-grid" id="gallery">
+          <!-- Remplacer chaque src par les vraies photos clients -->
+          <figure class="gallery-item reveal" data-category="wedding">
+            <img src="assets/images/creation-01.jpg" alt="Création de mariage - placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Wedding Cake</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="fiancailles">
+            <img src="assets/images/creation-02.jpg" alt="Gâteau d'anniversaire - placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Fiançailles</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="fiancailles">
+            <img src="assets/images/creation-03.jpg" alt="Number Cake - placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Fiançailles</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="anniversaire">
+            <img src="assets/images/creation-04.jpg" alt="Gâteau de Anniversaire- placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Anniversaire</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="anniversaire">
+            <img src="assets/images/creation-05.jpg" alt="Création personnalisée - placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Anniversaire</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="anniversaire">
+            <img src="assets/images/creation-06.jpg" alt="Wedding Cake élégant - placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Anniversaire</figcaption>
+          </figure>
+          <figure class="gallery-item reveal" data-category="anniversaire">
+            <img src="assets/images/creation-07.JPG" alt="Wedding Cake élégant - placeholder à remplacer" loading="lazy" />
+            <figcaption class="gallery-cap">Anniversaire</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+        <!-- ===== MINI GALERIE INTÉRIEURS ===== -->
+    <section class="mini-gallery section" aria-label="Aperçu de l'intérieur de nos gâteaux">
+      <div class="container">
+        <div class="mini-track">
+          <div class="mini-item">
+            <!-- Remplacer : assets/images/interieur-01.jpg -->
+            <img src="assets/images/interieur-01.jpg"
+                 alt="Coupe d'un gâteau Sabila Cake Design avec annotations d'ingrédients"
+                 loading="lazy" />
+          </div>
+          <div class="mini-item">
+            <!-- Remplacer : assets/images/interieur-02.jpg -->
+            <img src="assets/images/interieur-02.jpg"
+                 alt="Détail intérieur d'une création Sabila Cake Design"
+                 loading="lazy" />
+          </div>
+          <div class="mini-item">
+            <!-- Remplacer : assets/images/interieur-03.jpg -->
+            <img src="assets/images/interieur-03.jpg"
+                 alt="Coupe annotée d'un gâteau personnalisé Sabila Cake Design"
+                 loading="lazy" />
+          </div>
+          <div class="mini-item">
+            <!-- Remplacer : assets/images/interieur-04.jpg -->
+            <img src="assets/images/interieur-04.jpg"
+                 alt="Intérieur gourmand d'une création Sabila Cake Design"
+                 loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section class="menu-section section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Sur commande </span>
+          <h2 class="section-title">Composez votre gâteau idéal</h2>
+          <p class="section-sub">Choisissez les saveurs et les associations qui vous ressemblent, selon les possibilités proposées par Sabila Cake Design.</p>
+        </div>
+
+                <div class="menu-accordion" id="menuAccordion">
+          <!-- 01. TYPES DE GÂTEAUX -->
+          <article class="menu-block reveal">
+            <button class="menu-toggle" aria-expanded="false">
+              <span class="menu-num">01</span>
+              <span class="menu-title">Les types de gâteaux</span>
+              <span class="menu-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-panel">
+              <ul class="menu-list">
+                <li>Molly Cake</li>
+                <li>Génoise</li>
+                <li>Biscuit brownie</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 02. GANACHE MONTÉE -->
+          <article class="menu-block reveal">
+            <button class="menu-toggle" aria-expanded="false">
+              <span class="menu-num">02</span>
+              <span class="menu-title">La ganache montée</span>
+              <span class="menu-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-panel">
+              <ul class="menu-list">
+                <li>Chocolat noir</li>
+                <li>Chocolat au lait</li>
+                <li>Chocolat blanc <em>(selon vos goûts)</em></li>
+                <li>Crème au beurre <em>(selon vos goûts)</em> + praliné (pistache / noisette / amande) + oreo</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 03. GARNITURES -->
+          <article class="menu-block reveal">
+            <button class="menu-toggle" aria-expanded="false">
+              <span class="menu-num">03</span>
+              <span class="menu-title">Les garnitures</span>
+              <span class="menu-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-panel">
+              <p class="menu-sub">L'insert :</p>
+              <ul class="menu-list">
+                <li>Purée de fruits</li>
+              </ul>
+              
+              <p class="menu-sub">Les crémeux :</p>
+              <ul class="menu-list">
+                <li>Chocolat noir</li>
+                <li>Banane / fraise / framboise / mûre / citron</li>
+                <li>Noisettes</li>
+                <li>Pistache</li>
+                <li>Praliné noisette</li>
+                <li>Praliné amande</li>
+                <li>Praliné pistache</li>
+                <li>Caramel beurre salé</li>
+              </ul>
+              
+              <p class="menu-sub">Les autres garnitures :</p>
+              <ul class="menu-list">
+                <li>Chocolat à tartiner (cacao / noisette)</li>
+                <li>Pâte à pistache</li>
+                <li>Pâte à praliné (noisette / amande / pistache)</li>
+                <li>Caramel beurre salé</li>
+                <li>Kounafa + chocolat à tartiner (cacao / noisette) / pâte à pistache</li>
+                <li>Feuilletine + chocolat à tartiner (cacao / noisette) / pâte à pistache</li>
+                <li>Noix / noisette / pistache</li>
+                <li>Oreo / Ferrero Rocher / Raffaello / Bueno</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 04. SAVEURS -->
+          <article class="menu-block reveal">
+            <button class="menu-toggle" aria-expanded="false">
+              <span class="menu-num">04</span>
+              <span class="menu-title">Les saveurs</span>
+              <span class="menu-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-panel">
+              <ul class="menu-list">
+                <li>Fraise</li>
+                <li>Banane</li>
+                <li>Caramel</li>
+                <li>Mûre</li>
+                <li>Framboise</li>
+                <li>Citron</li>
+                <li>Pistache</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- 05. CHOCOLAT SABILA -->
+          <article class="menu-block reveal">
+            <button class="menu-toggle" aria-expanded="false">
+              <span class="menu-num">05</span>
+              <span class="menu-title">Chocolat Sabila</span>
+              <span class="menu-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="menu-panel">
+              <ul class="menu-list">
+                <li>Noir</li>
+                <li>Au lait</li>
+                <li>Blanc <em>(selon vos goûts)</em></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-cta reveal">
+          <a href="#" class="btn btn-primary whatsapp-link">Découvrir notre menu complet</a>
+          <p class="menu-note">Les combinaisons disponibles sont à confirmer directement avec Sabila Cake Design.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMMANDER ===== -->
+    <section class="order section" id="commander">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">En 3 étapes</span>
+          <h2 class="section-title">Comment commander ?</h2>
+          <p class="section-sub">Quelques étapes pour imaginer ensemble votre prochaine création.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num">01</span>
+            <h3>Imaginez votre gâteau</h3>
+            <p>Choisissez votre type de gâteau, vos saveurs, votre thème et les détails qui vous inspirent.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">02</span>
+            <h3>Contactez-nous</h3>
+            <p>Envoyez votre demande sur WhatsApp en partageant vos idées et les informations concernant votre événement.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">03</span>
+            <h3>Personnalisons votre création</h3>
+            <p>Échangeons ensemble pour définir les détails de votre commande, selon les disponibilités et les possibilités proposées.</p>
+          </div>
+        </div>
+
+        <div class="order-form-wrap reveal">
+          <h3 class="form-title">Préparer ma demande</h3>
+          <p class="form-intro">Remplissez ce formulaire, il préparera votre message WhatsApp. Vous pourrez le relire et l'envoyer vous-même.</p>
+
+          <form class="order-form" id="orderForm" novalidate>
+            <div class="form-row">
+              <label for="f-nom">Nom *</label>
+              <input type="text" id="f-nom" name="nom" required autocomplete="name" placeholder="Votre nom" />
+              <span class="form-error" data-error-for="f-nom"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="f-type">Type de création *</label>
+              <select id="f-type" name="type" required>
+                <option value="">— Choisir —</option>
+                <option>Gâteau d'anniversaire</option>
+                <option>Wedding Cake</option>
+                <option>Gâteau de fiançailles</option>
+                <option>Autre création</option>
+              </select>
+              <span class="form-error" data-error-for="f-type"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="f-date">Date souhaitée</label>
+              <input type="date" id="f-date" name="date" />
+              <span class="form-error" data-error-for="f-date"></span>
+            </div>
+
+            <div class="form-row">
+              <label for="f-parts">Nombre de parts</label>
+              <input type="number" id="f-parts" name="parts" min="1" placeholder="Ex : 15" />
+              <span class="form-error" data-error-for="f-parts"></span>
+            </div>
+
+                        <div class="form-row">
+              <label for="f-details">Votre commande (Saveurs, thème, couleurs...) *</label>
+              <textarea id="f-details" name="details" rows="4" required placeholder="Ex : Un gâteau chocolat-pistache sur le thème rose poudré et or pour un anniversaire..."></textarea>
+              <span class="form-error" data-error-for="f-details"></span>
+            </div>
+
+            <button type="submit" class="btn btn-whatsapp btn-full">Envoyer ma demande sur WhatsApp</button>
+            <p class="form-note">Aucune donnée n'est stockée. Votre message s'ouvrira dans WhatsApp, il vous restera à l'envoyer.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section class="about section" id="apropos">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <div class="frame frame-pink">
+            <img src="assets/images/about-cake.jpg" alt="Création Sabila Cake Design - placeholder à remplacer" loading="lazy" />
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <span class="eyebrow">Notre univers</span>
+          <h2 class="section-title">L'univers de<br><em>Sabila Cake Design</em></h2>
+          <div class="gold-divider left"></div>
+          <p>Chez Sabila Cake Design, chaque gâteau est une nouvelle occasion de créer quelque chose d'unique. Inspirées par vos envies, vos thèmes et vos moments précieux, nos créations sont pensées pour apporter une touche de douceur et d'élégance à chaque célébration.</p>
+          <p class="about-quote">« Parce que chaque moment mérite une création qui lui ressemble. »</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SOCIAL ===== -->
+    <section class="social section" id="social">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Suivez-nous</span>
+          <h2 class="section-title">Retrouvez notre univers</h2>
+          <p class="section-sub">Découvrez nos dernières créations, nos inspirations et les coulisses de notre travail.</p>
+        </div>
+        <div class="social-grid reveal">
+          <a href="https://www.instagram.com/cake.by.sabila" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="Instagram Sabila Cake Design">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.tiktok.com/@cake.by.sabila" target="_blank" rel="noopener noreferrer" class="social-card" aria-label="TikTok Sabila Cake Design">
+            <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M16.5 3c.3 2.2 1.6 3.9 3.8 4.2v3c-1.4 0-2.7-.4-3.8-1.2v6.5a6 6 0 1 1-6-6c.3 0 .6 0 .9.1v3.1a2.9 2.9 0 1 0 2.1 2.8V3h3z"/></svg>
+            <span>TikTok</span>
+          </a>
+        </div>
+        <p class="social-note reveal">Les URLs des profils sont à confirmer avec la cliente.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT / CTA ===== -->
+    <section class="contact section" id="contact">
+      <div class="container contact-inner reveal">
+        <div class="gold-divider"></div>
+        <h2 class="section-title">Un projet gourmand<br><em>en tête ?</em></h2>
+        <p class="contact-text">Partagez vos envies avec Sabila Cake Design et imaginons ensemble une création unique pour votre prochain événement.</p>
+        <div class="contact-actions">
+          <a href="#" class="btn btn-whatsapp whatsapp-link">Discuter sur WhatsApp</a>
+          <a href="https://www.instagram.com/cake.by.sabila" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Nous suivre sur Instagram</a>
+        </div>
+        <div class="gold-divider"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo.png" alt="Logo Sabila Cake Design" class="footer-logo" onerror="this.style.display='none';" />
+        <p class="footer-name">SABILA <span>Cake Design</span></p>
+        <p class="footer-phrase">Des créations uniques, imaginées avec passion.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navigation de pied de page">
+        <a href="#accueil">Accueil</a>
+        <a href="#creations">Nos créations</a>
+        <a href="#menu">Notre menu</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://www.instagram.com/cake.by.sabila" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@cake.by.sabila" aria-label="TikTok Sabila Cake Design">TikTok</a>
+        <a href="#" class="whatsapp-link">WhatsApp</a>
+      </div>
+
+      <p class="footer-copy">© <span id="year"></span> Sabila Cake Design. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- Bouton WhatsApp flottant (mobile) -->
+  <a href="#" class="whatsapp-float whatsapp-link" aria-label="Commander sur WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1s-.6.8-.7.9c-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1-.7-.6-1.1-1.4-1.2-1.6-.1-.2 0-.3.1-.4l.4-.5c.1-.1.1-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.4 2.3.9 2.3.6 2.7.6.4 0 1.3-.5 1.5-1 .2-.5.2-.9.1-1z"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Aperçu de l'image">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fermer l'aperçu">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Image précédente">&#10094;</button>
+    <img src="" alt="" id="lightboxImg" />
+    <button class="lightbox-next" id="lightboxNext" aria-label="Image suivante">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
